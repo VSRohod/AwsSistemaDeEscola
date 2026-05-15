@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGIN</title>
+    <link rel="stylesheet" href="all.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="shortcut icon" href="mochila.svg" type="image/x-icon">
+</head>
+
+<body>
+
+    <main>
+        <h1>LOGIN SISTEMA EDUCACIONAL</h1>
+        <form id="loginForm">
+            <div class="inputGrupo">
+                <label for="email"> <img src="email.svg" alt=""> </label>
+                <input type="email" name="email" id="email">
+            </div>
+            <div class="inputGrupo">
+                <label for="senha"> * </label>
+                <input type="password" name="senha" id="senha">
+            </div>
+            <div class="inputGrupo">
+               <button type="submit">ACESSAR CONTA </button>
+               <p id="erro" style="color: red; display: none;">USUARIO INCORRETO</p>
+            </div>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

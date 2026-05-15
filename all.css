@@ -1,0 +1,12 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+
+:root{
+    --azul : rgb(1, 1, 110) ;
+    --roxo : rgb(68, 1, 110) ;
+    --branco : rgb(238, 238, 238) ;
+    --verde : rgb(58, 195, 4) ;
+    --vermelho : rgb(195, 36, 4) ;
+}
