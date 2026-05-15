@@ -1,12 +1,16 @@
 *{
     padding: 0%;
     margin: 0%;
+    font-family: "Roboto";
 }
 
 :root{
     --azul : rgb(1, 1, 110) ;
+    --azul2 : rgb(1, 48, 110) ;
     --roxo : rgb(68, 1, 110) ;
     --branco : rgb(238, 238, 238) ;
+    --sombra : 10px 10px 10px rgb(74, 74, 74);
+    --gradiente : linear-gradient(180deg, rgb(2, 65, 90) 0%, rgb(0, 167, 189) 100%) ; 
     --verde : rgb(58, 195, 4) ;
     --vermelho : rgb(195, 36, 4) ;
 }

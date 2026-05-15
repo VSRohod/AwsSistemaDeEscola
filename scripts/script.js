@@ -17,10 +17,10 @@ document.getElementById("loginForm").addEventListener('submit', function(e) {
 
     if(email === CREDENCIAIS_PROFESSOR.email && senha === CREDENCIAIS_PROFESSOR.senha){
         alert(`SEJA BEM VINDO(A) PROFESSOR(A)!`);
-        window.location.href = "professor.html"
+        window.location.href = "../pages/professor.html"
     }else if(email === CREDENCIAIS_ALUNO.email && senha === CREDENCIAIS_ALUNO.senha){
         alert(`SEJA BEM VINDO(A) ALUNO(A)!`);
-        window.location.href = "aluno.html"
+        window.location.href = "../pages/aluno.html"
     }else{
         erro.style.display = "block";
     }
